@@ -1,0 +1,71 @@
+{
+  "device": "cuda",
+  "peak_vram_mb": 29.4,
+  "pg_tdfnet_parameters": 319910,
+  "pg_tdfnet_overall": {
+    "Mean_RMSE": 0.3863,
+    "Mean_MAE": 0.3082,
+    "Mean_R2": 0.9597,
+    "Physical_Violation_Rate_Pct": 0.0
+  },
+  "pg_tdfnet_per_oxide": {
+    "Al2O3": {
+      "RMSE": 0.5772,
+      "MAE": 0.4611,
+      "R2": 0.9861
+    },
+    "FeO": {
+      "RMSE": 0.2657,
+      "MAE": 0.212,
+      "R2": 0.9971
+    },
+    "TiO2": {
+      "RMSE": 0.2434,
+      "MAE": 0.195,
+      "R2": 0.9813
+    },
+    "CaO": {
+      "RMSE": 0.4112,
+      "MAE": 0.328,
+      "R2": 0.9151
+    },
+    "MgO": {
+      "RMSE": 0.4339,
+      "MAE": 0.3451,
+      "R2": 0.9192
+    }
+  },
+  "baseline_mlp_overall": {
+    "Mean_RMSE": 0.4187,
+    "Mean_MAE": 0.3302,
+    "Mean_R2": 0.9554,
+    "Physical_Violation_Rate_Pct": 0.0
+  },
+  "baseline_mlp_per_oxide": {
+    "Al2O3": {
+      "RMSE": 0.619,
+      "MAE": 0.4916,
+      "R2": 0.984
+    },
+    "FeO": {
+      "RMSE": 0.3128,
+      "MAE": 0.2442,
+      "R2": 0.9959
+    },
+    "TiO2": {
+      "RMSE": 0.2909,
+      "MAE": 0.219,
+      "R2": 0.9733
+    },
+    "CaO": {
+      "RMSE": 0.4281,
+      "MAE": 0.3436,
+      "R2": 0.9079
+    },
+    "MgO": {
+      "RMSE": 0.4426,
+      "MAE": 0.3526,
+      "R2": 0.9159
+    }
+  }
+}
